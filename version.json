@@ -1,7 +1,7 @@
 {
-    "versionCode":  101,
-    "versionName":  "4.31.0",
-    "apkUrl":  "https://github.com/mixOsApps/client-database-releases/releases/download/v4.31.0/client-database-4.31.0.apk",
-    "releaseNotes":  "Updates show their progress on screen (Background or Cancel), never download the same version twice, and only install when you tap Install.",
+    "versionCode":  104,
+    "versionName":  "4.34.0",
+    "apkUrl":  "https://github.com/mixOsApps/client-database-releases/releases/download/v4.34.0/client-database-4.34.0.apk",
+    "releaseNotes":  "Read WhatsApp chats on the watch (Arabic shown in English) and mark them read; the Scheduler plans the day with the route panel; orders can be corrected and resent to Masroofi.",
     "forceUpdate":  false
 }
