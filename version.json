@@ -1,7 +1,7 @@
 {
-    "versionCode":  104,
-    "versionName":  "4.34.0",
-    "apkUrl":  "https://github.com/mixOsApps/client-database-releases/releases/download/v4.34.0/client-database-4.34.0.apk",
-    "releaseNotes":  "Read WhatsApp chats on the watch (Arabic shown in English) and mark them read; the Scheduler plans the day with the route panel; orders can be corrected and resent to Masroofi.",
+    "versionCode":  105,
+    "versionName":  "4.35.0",
+    "apkUrl":  "https://github.com/mixOsApps/client-database-releases/releases/download/v4.35.0/client-database-4.35.0.apk",
+    "releaseNotes":  "Add a new client straight from the Add Order dialog with the + beside Select Client. The SPL map no longer keeps reloading or asking for location, and one tap picks the short address.",
     "forceUpdate":  false
 }
