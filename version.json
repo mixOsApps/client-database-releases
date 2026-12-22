@@ -1,7 +1,7 @@
 {
-    "versionCode":  105,
-    "versionName":  "4.35.0",
-    "apkUrl":  "https://github.com/mixOsApps/client-database-releases/releases/download/v4.35.0/client-database-4.35.0.apk",
-    "releaseNotes":  "Add a new client straight from the Add Order dialog with the + beside Select Client. The SPL map no longer keeps reloading or asking for location, and one tap picks the short address.",
+    "versionCode":  106,
+    "versionName":  "4.35.1",
+    "apkUrl":  "https://github.com/mixOsApps/client-database-releases/releases/download/v4.35.1/client-database-4.35.1.apk",
+    "releaseNotes":  "Library updates under the hood, including Excel export and import. The fingerprint prompt now shows the app icon.",
     "forceUpdate":  false
 }
