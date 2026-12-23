@@ -1,7 +1,7 @@
 {
-    "versionCode":  106,
-    "versionName":  "4.35.1",
-    "apkUrl":  "https://github.com/mixOsApps/client-database-releases/releases/download/v4.35.1/client-database-4.35.1.apk",
-    "releaseNotes":  "Library updates under the hood, including Excel export and import. The fingerprint prompt now shows the app icon.",
+    "versionCode":  107,
+    "versionName":  "4.35.2",
+    "apkUrl":  "https://github.com/mixOsApps/client-database-releases/releases/download/v4.35.2/client-database-4.35.2.apk",
+    "releaseNotes":  "Extend Session: removed the stray \"+\" button above the client.",
     "forceUpdate":  false
 }
