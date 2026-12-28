@@ -1,7 +1,7 @@
 {
-    "versionCode":  107,
-    "versionName":  "4.35.2",
-    "apkUrl":  "https://github.com/mixOsApps/client-database-releases/releases/download/v4.35.2/client-database-4.35.2.apk",
-    "releaseNotes":  "Extend Session: removed the stray \"+\" button above the client.",
+    "versionCode":  108,
+    "versionName":  "4.36.0",
+    "apkUrl":  "https://github.com/mixOsApps/client-database-releases/releases/download/v4.36.0/client-database-4.36.0.apk",
+    "releaseNotes":  "Add/Edit Schedule now has a session length: 1 hr, VIP, 2 hr or custom minutes. The Scheduler shows it on each card and uses it to work out how many more sessions fit.",
     "forceUpdate":  false
 }
