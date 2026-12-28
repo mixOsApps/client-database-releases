@@ -1,7 +1,7 @@
 {
-    "versionCode":  108,
-    "versionName":  "4.36.0",
-    "apkUrl":  "https://github.com/mixOsApps/client-database-releases/releases/download/v4.36.0/client-database-4.36.0.apk",
-    "releaseNotes":  "Add/Edit Schedule now has a session length: 1 hr, VIP, 2 hr or custom minutes. The Scheduler shows it on each card and uses it to work out how many more sessions fit.",
+    "versionCode":  109,
+    "versionName":  "4.37.0",
+    "apkUrl":  "https://github.com/mixOsApps/client-database-releases/releases/download/v4.37.0/client-database-4.37.0.apk",
+    "releaseNotes":  "Suggested replies on the watch: when a client asks about free times, booking or working hours, the watch offers a reply with your next free time, and replies you have used before. Nothing is sent without your tap.",
     "forceUpdate":  false
 }
