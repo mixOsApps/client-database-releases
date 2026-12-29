@@ -1,7 +1,7 @@
 {
-    "versionCode":  113,
-    "versionName":  "4.41.0",
-    "apkUrl":  "https://github.com/mixOsApps/client-database-releases/releases/download/v4.41.0/client-database-4.41.0.apk",
-    "releaseNotes":  "Google Drive backup: connect your Google account in Sync Settings and the whole database is backed up to your Drive by itself, and can be restored from there. Includes a security fix, so please update.",
+    "versionCode":  114,
+    "versionName":  "4.42.0",
+    "apkUrl":  "https://github.com/mixOsApps/client-database-releases/releases/download/v4.42.0/client-database-4.42.0.apk",
+    "releaseNotes":  "The Google Sheet sync is removed: Google Drive now backs up the whole database by itself. Before updating, check that Sync Settings shows a recent Google Drive backup. After a restore the app now restarts by itself.",
     "forceUpdate":  false
 }
