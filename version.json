@@ -1,7 +1,7 @@
 {
-    "versionCode":  114,
-    "versionName":  "4.42.0",
-    "apkUrl":  "https://github.com/mixOsApps/client-database-releases/releases/download/v4.42.0/client-database-4.42.0.apk",
-    "releaseNotes":  "The Google Sheet sync is removed: Google Drive now backs up the whole database by itself. Before updating, check that Sync Settings shows a recent Google Drive backup. After a restore the app now restarts by itself.",
-    "forceUpdate":  false
+    "versionCode": 115,
+    "versionName": "4.43.0",
+    "apkUrl": "https://github.com/mixOsApps/client-database-releases/releases/download/v4.43.0/client-database-4.43.0.apk",
+    "releaseNotes": "When you start a session, the app asks which booking it is and moves that booking to the real time (Undo puts it back). Bookings can have a travel time, also from the route planner. Session lengths count as they are: 30 minutes is 0.5, 1 h 30 is 1.5, VIP stays 2. Before updating, check that Sync Settings shows a recent Google Drive backup: an older version cannot open the database afterwards.",
+    "forceUpdate": false
 }
