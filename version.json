@@ -1,7 +1,7 @@
 {
-    "versionCode":  109,
-    "versionName":  "4.37.0",
-    "apkUrl":  "https://github.com/mixOsApps/client-database-releases/releases/download/v4.37.0/client-database-4.37.0.apk",
-    "releaseNotes":  "Suggested replies on the watch: when a client asks about free times, booking or working hours, the watch offers a reply with your next free time, and replies you have used before. Nothing is sent without your tap.",
+    "versionCode":  112,
+    "versionName":  "4.40.0",
+    "apkUrl":  "https://github.com/mixOsApps/client-database-releases/releases/download/v4.40.0/client-database-4.40.0.apk",
+    "releaseNotes":  "Work setups: choose Home service with driver, Home service + shop, Home service only or Shop only in Work Settings, and the Order dialog shows only what applies. New gas allowance per order, counted in your totals and sent to Masroofi (update Masroofi first). The session start message can go to your own contact, set in Order Options. Editing an order keeps its client feedback. Also new: website booking requests in the Scheduler, off until you turn them on.",
     "forceUpdate":  false
 }
